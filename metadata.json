@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Personal AI Hub",
+  "description": "Một ứng dụng AI cá nhân hóa cho phép người dùng quản lý API Key riêng tư và lưu trữ cục bộ, hỗ trợ trò chuyện thông minh với mô hình Gemini mới nhất.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
